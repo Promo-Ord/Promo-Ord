@@ -168,3 +168,30 @@
         font-size: 9px !important;
     }
 }
+/* MOVE BOTTOM NAV TO TOP */
+
+.bottom-nav {
+    position: relative !important;
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    height: 61px !important;
+    z-index: 20 !important;
+    margin: 0 auto !important;
+}
+
+/* REMOVE EXTRA MOBILE BOTTOM SPACE */
+
+@media (max-width: 700px) {
+    body {
+        padding-bottom: 0 !important;
+    }
+
+    .bottom-nav {
+        position: relative !important;
+        bottom: auto !important;
+        top: auto !important;
+    }
+}
