@@ -119,3 +119,52 @@
         right: 8px !important;
     }
 }
+/* HEADER TITLE PERFECT CENTER */
+
+.masthead {
+    justify-content: center !important;
+}
+
+.brand {
+    position: absolute !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    padding-left: 0 !important;
+    width: 55% !important;
+    max-width: 55% !important;
+    text-align: center !important;
+    z-index: 5 !important;
+}
+
+.brand h1,
+.brand p {
+    text-align: center !important;
+}
+
+/* LEFT LOGO */
+.crest {
+    position: relative;
+    z-index: 6;
+    margin-right: auto;
+}
+
+/* RIGHT LOGO */
+.national-art {
+    z-index: 6;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .brand {
+        width: 48% !important;
+        max-width: 48% !important;
+    }
+
+    .brand h1 {
+        font-size: 20px !important;
+    }
+
+    .brand p {
+        font-size: 9px !important;
+    }
+}
