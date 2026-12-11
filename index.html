@@ -1,69 +1,131 @@
 <!doctype html>
 <html lang="bn">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#00652f"><meta name="description" content="প্রমোশন আপডেট অর্ডন্যান্স কোর — পদোন্নতি সংক্রান্ত তথ্য, নীতিমালা ও প্রয়োজনীয় ডকুমেন্ট।">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#075b31">
+  <meta name="description" content="প্রমোশন আপডেট অর্ডন্যান্স কোর — পদোন্নতি সংক্রান্ত তথ্য, নীতিমালা ও প্রয়োজনীয় ডকুমেন্ট।">
   <title>প্রমোশন আপডেট অর্ডন্যান্স কোর</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topline"><span>বাংলাদেশ</span><span id="today">১০ ডিসেম্বর, ২০২৬</span></div>
-  <header class="masthead" id="home">
-    <a class="crest" href="#home" aria-label="হোম"><span class="crest-star">✹</span><span class="crest-cross">⚔</span><span class="crest-leaf">✦</span></a>
-    <div class="brand"><h1>প্রমোশন আপডেট<br>অর্ডন্যান্স কোর</h1><p>পদোন্নতি সংক্রান্ত তথ্য, নীতিমালা ও প্রয়োজনীয় ডকুমেন্ট</p></div>
-    <div class="national-art" aria-hidden="true"><div class="bd-flag"><i></i></div><div class="shaheed"><i></i><i></i><i></i><i></i></div><div class="greenery"></div></div>
-  </header>
-  <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
-    <a class="active" href="#home"><span>⌂</span> হোম</a>
-    <button id="menuToggle" type="button"><span>☰</span> মেনু <b>⌄</b></button>
-    <a href="#search"><span>⌕</span> অনুসন্ধান</a>
-    <a href="#contact"><span>♟</span> লগইন</a>
-  </nav>
-  <nav class="mobile-menu" id="mobileMenu"><a href="#updates">সর্বশেষ আপডেট</a><a href="#policy">পদোন্নতি নীতিমালা</a><a href="#exam">যোগ্যতা ও পরীক্ষা</a><a href="#documents">অফিস আদেশ ও PDF</a><a href="#contact">যোগাযোগ</a></nav>
+  <div class="topline">
+    <div class="topline-inner"><span>বাংলাদেশ</span><span id="today">তারিখ</span></div>
+  </div>
 
-  <main>
+  <header class="masthead" id="home">
+    <a class="crest" href="#home" aria-label="হোম"></a>
+    <div class="brand">
+      <h1>প্রমোশন আপডেট<br>অর্ডন্যান্স কোর</h1>
+      <p>পদোন্নতি সংক্রান্ত তথ্য, নীতিমালা ও প্রয়োজনীয় ডকুমেন্ট</p>
+    </div>
+    <div class="national-art" aria-label="প্রতিষ্ঠানের লোগো"></div>
+  </header>
+
+  <nav class="bottom-nav" aria-label="মোবাইল নেভিগেশন">
+    <a href="#home"><span>⌂</span>হোম</a>
+    <a href="#updates"><span>▦</span>আপডেট</a>
+    <a href="#documents"><span>▤</span>ডকুমেন্ট</a>
+    <a href="#contact"><span>☎</span>যোগাযোগ</a>
+    <a href="#home"><span>↑</span>উপরে</a>
+  </nav>
+
+  <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
+    <div class="nav-inner">
+      <a class="active" href="#home"><span>⌂</span> হোম</a>
+      <button id="menuToggle" type="button"><span>☰</span> মেনু <b>⌄</b></button>
+      <a href="#updates"><span>▤</span> সর্বশেষ আপডেট</a>
+      <a href="#search"><span>⌕</span> অনুসন্ধান</a>
+      <a href="#contact"><span>✉</span> যোগাযোগ</a>
+    </div>
+  </nav>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="অতিরিক্ত মেনু">
+    <a href="#policy">পদোন্নতি নীতিমালা</a>
+    <a href="#eligibility">পদোন্নতির যোগ্যতা</a>
+    <a href="#exam">পরীক্ষার তথ্য</a>
+    <a href="#documents">অফিস আদেশ ও PDF</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+
+  <main class="page-shell">
     <section class="hero-banner" aria-label="প্রমোশন আপডেট অর্ডন্যান্স কোর">
-      <img src="hero-soldiers.png" alt="সবুজ পোশাকে সারিবদ্ধ সেনাসদস্যদের প্রতীকী ব্যানার">
-      <div class="hero-title"><h2>প্রমোশন আপডেট<br><em>অর্ডন্যান্স কোর</em></h2><p>পদোন্নতি সংক্রান্ত সকল তথ্য এখন এক জায়গায়</p></div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-sun"></div><div class="hero-hill hill-one"></div><div class="hero-hill hill-two"></div>
+        <div class="hero-figures"><i></i><i></i><i></i></div>
+        <div class="hero-lines"></div>
+      </div>
+      <div class="hero-copy">
+        <span class="hero-kicker">অর্ডন্যান্স কোর</span>
+        <h2>প্রমোশন আপডেট<br><em>তথ্য ও সেবা</em></h2>
+        <p>পদোন্নতি সংক্রান্ত প্রয়োজনীয় তথ্য, নীতিমালা ও ডকুমেন্ট এক জায়গায়</p>
+        <a href="#updates" class="hero-button">সর্বশেষ আপডেট দেখুন <b>›</b></a>
+      </div>
+      <div class="hero-seal" aria-hidden="true"><span>✦</span><b>OC</b><small>ORDNANCE</small></div>
     </section>
 
-    <section class="quick-section" aria-label="দ্রুত অ্যাক্সেস"><h2 class="ribbon-title">দ্রুত অ্যাক্সেস</h2>
+    <section class="quick-section" aria-label="দ্রুত অ্যাক্সেস">
+      <div class="section-heading"><span></span><h2>দ্রুত অ্যাক্সেস</h2><span></span></div>
       <div class="quick-grid">
-        <a href="#updates" class="quick-card"><span class="ico">♟</span><b>সর্বশেষ<br>আপডেট</b></a>
-        <a href="#policy" class="quick-card"><span class="ico">▤</span><b>পদোন্নতি<br>নীতিমালা</b></a>
-        <a href="#eligibility" class="quick-card"><span class="ico people">●●●</span><b>পদোন্নতিক<br>যোগ্যতা</b></a>
-        <a href="#exam" class="quick-card"><span class="ico">▦</span><b>পদোন্নতি<br>পরীক্ষার তথ্য</b></a>
-        <a href="#documents" class="quick-card"><span class="ico folder">▰</span><b>অফিস আদেশ<br>ও PDF</b></a>
-        <a href="#search" class="quick-card"><span class="ico search-ico">⌕</span><b>তথ্য অনুসন্ধান</b></a>
+        <a href="#updates" class="quick-card"><span class="quick-icon">▣</span><b>সর্বশেষ<br>আপডেট</b><i>বিস্তারিত দেখুন ›</i></a>
+        <a href="#policy" class="quick-card"><span class="quick-icon">▤</span><b>পদোন্নতি<br>নীতিমালা</b><i>বিস্তারিত দেখুন ›</i></a>
+        <a href="#eligibility" class="quick-card"><span class="quick-icon">♙</span><b>পদোন্নতির<br>যোগ্যতা</b><i>বিস্তারিত দেখুন ›</i></a>
+        <a href="#exam" class="quick-card"><span class="quick-icon">▦</span><b>পরীক্ষার<br>তথ্য</b><i>বিস্তারিত দেখুন ›</i></a>
+        <a href="#documents" class="quick-card"><span class="quick-icon">▱</span><b>অফিস আদেশ<br>ও PDF</b><i>বিস্তারিত দেখুন ›</i></a>
+        <a href="#search" class="quick-card"><span class="quick-icon">⌕</span><b>তথ্য<br>অনুসন্ধান</b><i>বিস্তারিত দেখুন ›</i></a>
       </div>
     </section>
 
     <section class="updates-panel" id="updates">
-      <div class="panel-heading"><span class="megaphone">◀</span><h2>সর্বশেষ আপডেট</h2><a href="#documents">সব দেখুন <b>➜</b></a></div>
+      <div class="panel-heading">
+        <div class="heading-symbol">▤</div><div><small>নোটিশ বোর্ড</small><h2>সর্বশেষ আপডেট</h2></div>
+        <a href="#documents">সব দেখুন <b>›</b></a>
+      </div>
       <div class="update-rows">
-        <article class="update-row"><span class="file-icon green-file">▤</span><span class="new-tag">নতুন</span><h3>অর্ডন্যান্স কোরের ২০২৬-২৭ অর্থবছরের পদোন্নতি সংক্রান্ত নতুন নির্দেশনা জারি</h3><time>▦ &nbsp;৮ ডিসেম্বর, ২০২৬</time></article>
-        <article class="update-row"><span class="file-icon blue-file">▤</span><h3>পদোন্নতি পরীক্ষার সময়সূচি প্রকাশ</h3><time>▦ &nbsp;১ ডিসেম্বর, ২০২৬</time></article>
-        <article class="update-row"><span class="file-icon blue-file">▤</span><h3>পদোন্নতি নীতিমালা সংশোধনী-২০২৬</h3><time>▦ &nbsp;২৫ নভেম্বর, ২০২৬</time></article>
-        <article class="update-row"><span class="file-icon blue-file">▤</span><h3>অফিস আদেশ: পদোন্নতি সংক্রান্ত</h3><time>▦ &nbsp;২০ নভেম্বর, ২০২৬</time></article>
+        <article class="update-row"><span class="file-icon green-file">▤</span><span class="new-tag">নতুন</span><h3>অর্ডন্যান্স কোরের পদোন্নতি সংক্রান্ত নতুন নির্দেশনা</h3><time>৮ ডিসেম্বর, ২০২৬</time></article>
+        <article class="update-row"><span class="file-icon blue-file">▤</span><h3>পদোন্নতি পরীক্ষার সময়সূচি প্রকাশ</h3><time>১ ডিসেম্বর, ২০২৬</time></article>
+        <article class="update-row"><span class="file-icon blue-file">▤</span><h3>পদোন্নতি নীতিমালা সংশোধনী</h3><time>২৫ নভেম্বর, ২০২৬</time></article>
+        <article class="update-row"><span class="file-icon blue-file">▤</span><h3>পদোন্নতি সংক্রান্ত অফিস আদেশ</h3><time>২০ নভেম্বর, ২০২৬</time></article>
       </div>
     </section>
 
-    <section class="quote-panel"><span class="quote-mark">“</span><blockquote>দীপ্ত হস্ত করি সশস্ত্র।<br>সেনাবাহিনীর ঐতিহ্য ও গৌরবের অংশ।</blockquote><b>— অর্ডন্যান্স কোর</b><div class="silhouette" aria-hidden="true"><span>♟　♟　♟　♟</span><span class="heli">✈</span></div></section>
+    <section class="quote-panel">
+      <div class="quote-emblem">✦</div>
+      <div><small>আমাদের অঙ্গীকার</small><blockquote>যোগ্যতা, দক্ষতা ও নিষ্ঠার স্বীকৃতিই<br>পদোন্নতির মূল ভিত্তি</blockquote><b>— অর্ডন্যান্স কোর</b></div>
+    </section>
 
     <section class="below-grid">
-      <div class="info-card" id="policy"><h2>পদোন্নতি নীতিমালা</h2><p>প্রযোজ্য নীতিমালা, বিধি ও নির্দেশনা সম্পর্কে জানুন।</p><a href="#documents">বিস্তারিত দেখুন →</a></div>
-      <div class="info-card" id="eligibility"><h2>পদোন্নতির যোগ্যতা</h2><p>যোগ্যতা, অভিজ্ঞতা ও প্রয়োজনীয় শর্তাবলি।</p><a href="#documents">বিস্তারিত দেখুন →</a></div>
-      <div class="info-card" id="exam"><h2>পরীক্ষার তথ্য</h2><p>পরীক্ষা, প্রশিক্ষণ ও মূল্যায়ন সংক্রান্ত তথ্য।</p><a href="#documents">বিস্তারিত দেখুন →</a></div>
+      <div class="info-card" id="policy"><span class="info-icon">▤</span><h2>পদোন্নতি নীতিমালা</h2><p>প্রযোজ্য নীতিমালা, বিধি ও নির্দেশনা সম্পর্কে জানুন।</p><a href="#documents">বিস্তারিত দেখুন <b>›</b></a></div>
+      <div class="info-card" id="eligibility"><span class="info-icon">♙</span><h2>পদোন্নতির যোগ্যতা</h2><p>যোগ্যতা, অভিজ্ঞতা ও প্রয়োজনীয় শর্তাবলি।</p><a href="#documents">বিস্তারিত দেখুন <b>›</b></a></div>
+      <div class="info-card" id="exam"><span class="info-icon">▦</span><h2>পরীক্ষার তথ্য</h2><p>পরীক্ষা, প্রশিক্ষণ ও মূল্যায়ন সংক্রান্ত তথ্য।</p><a href="#documents">বিস্তারিত দেখুন <b>›</b></a></div>
       <aside class="side-tools">
-        <section class="tool-card" id="search"><h3>অনুসন্ধান</h3><p>শিরোনাম বা কী-ওয়ার্ড লিখে খুঁজুন।</p><div class="search-box"><input id="searchInput" type="search" placeholder="যেমন: পদোন্নতি নীতিমালা"><button id="searchBtn" aria-label="খুঁজুন">⌕</button></div><p id="searchResult" class="result" aria-live="polite"></p></section>
-        <section class="tool-card" id="documents"><h3>গুরুত্বপূর্ণ ডকুমেন্ট</h3><a class="doc-row" href="#" data-doc><span>PDF</span><b>পদোন্নতি নীতিমালা<small>নীতিমালা ও নির্দেশনা</small></b></a><a class="doc-row" href="#" data-doc><span>PDF</span><b>অফিস আদেশ<small>সংশ্লিষ্ট অফিস আদেশ</small></b></a><a class="doc-row" href="#" data-doc><span>PDF</span><b>যোগ্যতার বিবরণ<small>শর্ত ও যোগ্যতা</small></b></a></section>
-        <section class="tool-card" id="contact"><h3>যোগাযোগ</h3><p>সংশ্লিষ্ট তথ্যের জন্য যোগাযোগ করুন।</p><div class="phone-box"><span>+880</span><input id="phone" inputmode="numeric" maxlength="10" placeholder="1XXXXXXXXX"></div><button class="contact-btn" id="contactBtn">যোগাযোগের তথ্য</button><small id="contactMsg">এটি একটি ডেমো ফর্ম; OTP পাঠানো হয় না।</small></section>
+        <section class="tool-card" id="search">
+          <h3><span>⌕</span> তথ্য অনুসন্ধান</h3><p>শিরোনাম বা কী-ওয়ার্ড লিখে খুঁজুন।</p>
+          <div class="search-box"><input id="searchInput" type="search" placeholder="যেমন: পদোন্নতি নীতিমালা"><button id="searchBtn" aria-label="খুঁজুন">খুঁজুন</button></div>
+          <p id="searchResult" class="result" aria-live="polite"></p>
+        </section>
+        <section class="tool-card" id="documents">
+          <h3><span>▤</span> গুরুত্বপূর্ণ ডকুমেন্ট</h3>
+          <a class="doc-row" href="#" data-doc><span>PDF</span><b>পদোন্নতি নীতিমালা<small>নীতিমালা ও নির্দেশনা</small></b></a>
+          <a class="doc-row" href="#" data-doc><span>PDF</span><b>অফিস আদেশ<small>সংশ্লিষ্ট অফিস আদেশ</small></b></a>
+          <a class="doc-row" href="#" data-doc><span>PDF</span><b>যোগ্যতার বিবরণ<small>শর্ত ও যোগ্যতা</small></b></a>
+        </section>
+        <section class="tool-card" id="contact">
+          <h3><span>☎</span> যোগাযোগ</h3><p>সংশ্লিষ্ট তথ্যের জন্য যোগাযোগ করুন।</p>
+          <div class="phone-box"><span>+880</span><input id="phone" inputmode="numeric" maxlength="10" placeholder="1XXXXXXXXX"></div>
+          <button class="contact-btn" id="contactBtn">তথ্য জমা দিন</button>
+          <small id="contactMsg">এটি একটি ডেমো ফর্ম; OTP পাঠানো হয় না।</small>
+        </section>
       </aside>
     </section>
   </main>
-  <footer><div><b>প্রমোশন আপডেট অর্ডন্যান্স কোর</b><p>পদোন্নতি সংক্রান্ত তথ্য ও প্রয়োজনীয় ডকুমেন্ট</p></div><small>© <span id="year"></span> সর্বস্বত্ব সংরক্ষিত</small></footer>
-  <nav class="bottom-nav" aria-label="মোবাইল নেভিগেশন"><a href="#home"><span>◆</span>হোম</a><a href="#updates"><span>▦</span>মেনু</a><a href="#documents"><span>▤</span>ডাউনলোড</a><a href="#contact"><span>☎</span>যোগাযোগ</a><a href="#home"><span>↑</span>উপরে</a></nav>
+
+  <footer>
+    <div class="footer-brand"><span class="footer-mark">✦</span><div><b>প্রমোশন আপডেট অর্ডন্যান্স কোর</b><p>পদোন্নতি সংক্রান্ত তথ্য, নীতিমালা ও প্রয়োজনীয় ডকুমেন্ট</p></div></div>
+    <small>© <span id="year"></span> সর্বস্বত্ব সংরক্ষিত</small>
+  </footer>
   <script src="script.js"></script>
-</body></html>
+</body>
+</html>
