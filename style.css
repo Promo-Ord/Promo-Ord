@@ -54,24 +54,6 @@ body {
   background: linear-gradient(90deg, #fff 0%, #fff 65%, #e8f6f7 100%);
 }
 
-/* LEFT LOGO */
-.crest {
-  position: relative;
-  z-index: 6;
-  width: 74px;
-  height: 74px;
-  flex: 0 0 74px;
-  margin-right: auto;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  background: transparent url("https://raw.githubusercontent.com/Promo-Ord/Promo-Ord/main/logo-left.png") center / contain no-repeat;
-  display: block;
-  text-decoration: none;
-}
-
-.crest span { display: none; }
-
 /* CENTER TITLE */
 .brand {
   position: absolute;
@@ -102,23 +84,6 @@ body {
   text-align: center;
 }
 
-/* RIGHT LOGO */
-.national-art {
-  position: absolute;
-  z-index: 6;
-  width: 74px;
-  height: 74px;
-  right: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  overflow: visible;
-  opacity: 1;
-  background: transparent url("https://raw.githubusercontent.com/Promo-Ord/Promo-Ord/main/logo-right.png") center / contain no-repeat;
-}
-
-.national-art .bd-flag,
-.national-art .shaheed,
-.national-art .greenery { display: none; }
 
 /* DESKTOP MAIN NAVIGATION */
 .main-nav {
