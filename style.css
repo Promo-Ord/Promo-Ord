@@ -801,4 +801,4 @@ footer small { font-size: 11px; color: #c4e1ce; }
   .bottom-nav a span { font-size: 23px; }
 
   .update-row { grid-template-columns: 21px minmax(0, 1fr) 88px; }
-   }
+}
